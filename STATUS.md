@@ -17,9 +17,12 @@ Fertig, wenn ich ein Riff durchspielen kann und Sterne bekomme.
 - Umschalter Stimmen / Riff
 - Laufender Tab, Tempo 40–120 BPM, visuelles Metronom, 4 Schläge Einzähler, Wiederholen
 
+## Plan
+- Umsetzungsplan v2 gilt (Etappen neu geordnet: 2 = alphaTab, Import, Klang)
+
 ## Was fehlt
 - Etappe 1 Teil 2: Bewertung mit Sternen
-- Etappe 2 bis 5 laut Umsetzungsplan
+- Etappe 2 bis 6 laut Umsetzungsplan v2
 - PWA (Manifest, Offline), Drop D
 
 ## Dateien
@@ -29,6 +32,7 @@ Fertig, wenn ich ein Riff durchspielen kann und Sterne bekomme.
 - tuner.js: Saiten, Anzeige, Bewertung beim Stimmen
 - tab.js: Riff laden, Tab-Anzeige, Metronom, Umschalter
 - riffs.json: Riff-Daten
+- sound.js: Riff anhören (nachgebildeter Gitarrenklang, bisher nur tiefe E-Saite)
 
 ## Hinweise für Teil 2
 - tab.js stellt window.Tab bereit: riff, position (Schläge), laeuft, markiere(index, klasse)
