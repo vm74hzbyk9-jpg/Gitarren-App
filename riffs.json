@@ -1,0 +1,17 @@
+{
+  "riffs": [
+    {
+      "id": "erster-riff",
+      "titel": "Erster Riff (tiefe E-Saite)",
+      "bpm": 60,
+      "schlaege": 16,
+      "erklaerung": "Zeit in Schlägen (ab 0), Saite 6 = tiefe E-Saite, Bund 0 = leer",
+      "noten": [
+        {"zeit":0,"saite":6,"bund":0,"dauer":1},{"zeit":1,"saite":6,"bund":0,"dauer":0.5},{"zeit":1.5,"saite":6,"bund":3,"dauer":0.5},{"zeit":2,"saite":6,"bund":5,"dauer":1},{"zeit":3,"saite":6,"bund":3,"dauer":1},
+        {"zeit":4,"saite":6,"bund":0,"dauer":1},{"zeit":5,"saite":6,"bund":0,"dauer":0.5},{"zeit":5.5,"saite":6,"bund":3,"dauer":0.5},{"zeit":6,"saite":6,"bund":7,"dauer":1},{"zeit":7,"saite":6,"bund":5,"dauer":1},
+        {"zeit":8,"saite":6,"bund":0,"dauer":1},{"zeit":9,"saite":6,"bund":0,"dauer":0.5},{"zeit":9.5,"saite":6,"bund":3,"dauer":0.5},{"zeit":10,"saite":6,"bund":5,"dauer":1},{"zeit":11,"saite":6,"bund":3,"dauer":1},
+        {"zeit":12,"saite":6,"bund":8,"dauer":1},{"zeit":13,"saite":6,"bund":7,"dauer":1},{"zeit":14,"saite":6,"bund":5,"dauer":0.5},{"zeit":14.5,"saite":6,"bund":3,"dauer":0.5},{"zeit":15,"saite":6,"bund":0,"dauer":1}
+      ]
+    }
+  ]
+}
